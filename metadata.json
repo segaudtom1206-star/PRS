@@ -1,0 +1,5 @@
+{
+  "name": "Simulateur PRS — Poste à Relais à Transit Souple",
+  "description": "Simulateur pédagogique interactif d'un Poste d'Aiguillage Tout Relais à Transit Souple (PRS SNCF) avec pupitre TCO, voie et signaux animés, train virtuel et schémas électriques temps réel.",
+  "requestFramePermissions": []
+}
